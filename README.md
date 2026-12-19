@@ -6,7 +6,7 @@
 
 **Can you bring all six transports home?** You fly the lead fighter. Break through the escort, open the flagship’s shields and destroy its heart. Or take the long way around. Skim the water at Tide Bridge, thread the city, race through the rings or fly to the ice moon.
 
-The 29-second trailer uses in-game recordings, including scripted flights. The edit joins separate runs through the rings, slows the footage and adds an orchestral mix. You control your fighter throughout the game.
+The 43-second trailer, *Bring the Sun Home*, pairs in-game footage with an original score. We used scripted flights and cinematic cameras, slowed the action and joined separate flights at the rings. You pilot your own fighter in the game.
 
 ## Your first flight
 
