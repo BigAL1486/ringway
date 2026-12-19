@@ -6,7 +6,7 @@
 
 **Can you bring all six transports home?** You fly the lead fighter. Break through the escort, open the flagship’s shields and destroy its heart. Or take the long way around. Skim the water at Tide Bridge, thread the city, race through the rings or fly to the ice moon.
 
-The 43-second trailer, *Bring the Sun Home*, pairs in-game footage with an original score. We used scripted flights and cinematic cameras, slowed the action and joined separate flights at the rings. You pilot your own fighter in the game.
+The 60-second trailer, [*Sun Run*](https://bigal1486.github.io/ringway/trailer/), follows a pilot through Tower 724, into the heart of a star and back through the same opening. It uses scripted flights in Ringway, custom cameras, slow motion and a transition that joins two flights through the harbor gate. The score is *Afterlight*. You fly the ship yourself in the game.
 
 ## Your first flight
 
