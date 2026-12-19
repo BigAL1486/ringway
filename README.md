@@ -6,7 +6,7 @@
 
 **Can you bring all six transports home?** You fly the lead fighter. Break through the escort, open the flagship’s shields and destroy its heart. Or take the long way around. Skim the water at Tide Bridge, thread the city, race through the rings or fly to the ice moon.
 
-The 60-second trailer, [*Sun Run*](https://bigal1486.github.io/ringway/trailer/), follows a pilot through Tower 724, into the heart of a star and back through the same opening. It uses scripted flights in Ringway, custom cameras, slow motion and a transition that joins two flights through the harbor gate. The score is *Afterlight*. You fly the ship yourself in the game.
+In the 75-second trailer, [*Sun Run*](https://bigal1486.github.io/ringway/trailer/), a pilot blasts through Tower 724, takes on two interceptors in orbit and races back through the same opening. The Intercept Cut uses scripted flights in Ringway, custom camera moves, slow motion and a transition that joins two flights at the harbor gate. The original score is *Afterlight*. In the game, you fly the ship yourself.
 
 ## Your first flight
 
@@ -33,4 +33,5 @@ Your wingmen fire with you. Choose **Pause → Wingmen** to go solo. The [illust
 Ringway is an original 3D browser game made with ChatGPT and Codex. The game draws the world in real time and makes its own music and sound effects. It runs in a modern browser with hardware acceleration. No account or installation is needed.
 
 This repository contains the playable release and its guide. GitHub Pages serves the files in `docs/`. Progress stays in the browser and is separate for each hosting address.
+
 
