@@ -6,7 +6,9 @@
 
 **Can you bring all six transports home?** You fly the lead fighter. Break through the escort, open the flagship’s shields and destroy its heart. Or take the long way around. Skim the water at Tide Bridge, thread the city, race through the rings or fly to the ice moon.
 
-In the 47.5-second trailer, [*Sun Run*](https://bigal1486.github.io/ringway/trailer/), a pilot blasts through Tower 724, takes on two interceptors in orbit and races back through the same opening. The Intercept Cut shows scripted flights in Ringway at normal game speed, filmed with custom cameras at 60 frames per second. A transition joins two flights at the harbor gate. The original score is *Afterlight*. In the game, you fly the ship yourself.
+Watch Tower 724 at the beginning of the 75-second [*Sun Run* trailer](https://bigal1486.github.io/ringway/trailer/). Remember that opening on the way home. In between, a second tower falls, a freighter breaks apart and a squadron fights its way through the fleet.
+
+We filmed the Extended Cut in Ringway with scripted pilots and custom cameras at normal game speed, 60 frames per second. The ring transitions join separate flights. The original score is *Afterlight*. In the game, you fly the ship yourself.
 
 ## Your first flight
 
