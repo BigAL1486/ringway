@@ -7,14 +7,16 @@
 ## Take off
 
 1. Choose **Start flight school**. Swipe the sky, drag with a mouse or swipe with two fingers on a trackpad. Lift to keep your heading.
-2. Hold **W** to accelerate, **S** to slow down and **B** to brake. While learning, tap W or S for a small speed change. Or use **Cruise**, **Hover** and the left throttle. Try **W → B → W** during the roll lesson. Your earlier controls still work. Use **Back** to repeat an exercise.
+2. Hold **W** to accelerate, **S** to slow down and **B** to brake gradually. Release B to keep the new throttle setting. Click **Hover** for an immediate stop. While learning, tap W or S for a small speed change. Or use **Cruise**, **Hover** and the left throttle. Try **W → B → W** during the roll lesson. Your earlier controls still work. Use **Back** to repeat an exercise.
 3. Tap **Roll** or press **Q** or **E**. Then use **Lock** (**R**) and hold **Fire** (**F**) to hit the practice fighter.
 4. Choose **Guns → Lance** (**6**). Lock the armored ship and hold Fire until all five bars break.
 5. Lock the moving target, then tap **Missile** (**J**) once. Missiles work alongside every gun.
 
+If two-finger swipes turn the wrong way, press **I** once while flying. Or preview the direction in the [trackpad check](https://bigal1486.github.io/ringway/Pilot-guide.html#trackpad) before opening the game. This affects both trackpad axes in this browser.
+
 The first license pays 45 scrap and unlocks Lance and guided missiles. Replays keep your progress and pay no additional scrap.
 
-**Pause → Wingmen** lets you fly solo or bring Rook and Vale. They fire on their own. Use **Wing** (**Y**) to focus their fire or call for cover. Your choice is saved in this browser.
+**Pause → Wingmen** lets you fly solo or bring Rook and Vale. They fire on their own. Use **Wing** (**Y**) to focus their fire or call for cover. Every fresh launch starts solo. You can change your formation at any time in Pause.
 
 ## Choose when to fight
 
@@ -24,6 +26,8 @@ The first license pays 45 scrap and unlocks Lance and guided missiles. Replays k
 4. Lock the exposed heart and press **Missile** (**J**) once. Rehearsing never spends your missiles or changes your campaign record.
 
 ## Take a look around
+
+The [flight atlas](https://bigal1486.github.io/ringway/Pilot-guide.html#views) opens 24 scenes in 3D. Drag to look around. Choose **Fly** and raise the throttle to set off.
 
 Use **World tour** after flight school, or finish the battle rehearsal. Tap a thumbnail to preview a destination. **Set course** draws a route. Your ship stays in your hands. Use **Free flight** to roam without a route or **Open map** for more choices.
 
@@ -62,7 +66,7 @@ Roll when the red beam warns you. **Space** activates Surge or reflects a pink s
 | Vortex gravity well | 9 | Two fleet wins |
 | Guided missiles | J after R | Tutorial or 3 takedowns |
 
-Lance, Chain and Nova are available to try in fleet battles. Press **R** to lock or cycle targets, hold **F** to fire, **Q** or **E** to roll and **Y** to call the wing. **W** speeds up, **S** slows down and **B** brakes. Hold **Rise** or **Z** to climb.
+Lance, Chain and Nova are available to try in fleet battles. Press **R** to lock or cycle targets, hold a click on a target or **F** to fire, **Q** or **E** to roll and **Y** to call the wing. **W** speeds up, **S** slows down and **B** brakes. Hold **Rise** or **Z** to climb.
 
 **Lost?** Open **Pause → How to play** and select **Take a cockpit tour**. It points to the actual instruments with time stopped. Replay the tutorial in free flight. Pause and open the Pilot guide for tactics, convoy records and challenges.
 
